@@ -4,9 +4,9 @@ CIS117 — Introduction to Generative AI and API Programming — Final Project
 Author: Sean Fay  
 Date: December 2026
 
-## Video Demonstration
+## Video Demonstration @ google drive link below
 
-🎥 
+🎥 https://drive.google.com/file/d/1pvfHrYvokBioZsiYNOFvXCwZ9qUG4G1E/view?usp=sharing
 
 ## Overview
 
